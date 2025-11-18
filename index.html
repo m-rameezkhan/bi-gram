@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Co-occurrence Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">WordAnalyzer</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="saved.html">Saved Tables</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Word Co-occurrence Table Generator</h1>
+        <p>Enter your paragraph below to see how words follow each other in your text.</p>
+
+        <textarea id="paragraph" placeholder="Enter your paragraph here..."></textarea>
+
+        <div class="button-group">
+            <button id="generateBtn">Generate Table</button>
+            <button id="segmentBtn">Segment Sentences</button> <!-- New button -->
+            <button id="clearBtn" class="secondary">Clear</button>
+        </div>
+
+        <!-- Container for segmented sentences -->
+        <div id="sentenceContainer" class="saved-tables" style="margin-top:20px;"></div>
+
+        <div id="tableContainer"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Connect with me:</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/m-rameezkhan" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/m-rameezkhan" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/mrameezkhan_" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.upwork.com/freelancers/mrameezkhan1785" target="_blank"><i
+                        class="fab fa-upwork"></i></a>
+            </div>
+            <p class="copyright">
+                © 2025 Developed by <a href="https://github.com/m-rameezkhan" target="_blank">M Rameez Khan</a>. All
+                rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification"></div>
+
+    <!-- Confirmation Dialog -->
+    <div id="confirmation" class="confirmation">
+        <div class="confirmation-box">
+            <p id="confirmMessage">Are you sure?</p>
+            <div class="confirm-buttons">
+                <button id="confirmYes">Yes</button>
+                <button id="confirmNo">No</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
